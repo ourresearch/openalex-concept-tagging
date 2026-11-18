@@ -30,7 +30,7 @@ Use the notebooks in this directory if you would like to deploy the model locall
 In order to deploy the model/container in AWS or deploy the model/container locally, you will need the model artifacts. These can be downloaded from our S3 bucket using the AWS CLI. Once the AWS CLI is installed and set up for your account (aws configure), run the following command:
 
 ```bash
-aws s3 cp s3://openalex-concept-tagger-model-files/ . --recursive
+aws s3 cp s3://openalex-public-models/openalex-concept-tagger-model-files/ . --recursive
 ```
 
 The files in this repository can be used to transform the input data correctly and load the model files. Both the V1 and V2 model files are kept at this location so make sure to use the V2 model if you want the latest (best) model.
